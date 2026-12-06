@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: video-studio-bot
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
